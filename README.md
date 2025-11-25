@@ -85,7 +85,7 @@ Cuando se realiza una inscripción, el módulo envía un JSON con la siguiente e
 
 ## Autor
 
-Módulo desarrollado para integración con N8N.
+Leon. M. Saia
 
 ## Licencia
 
